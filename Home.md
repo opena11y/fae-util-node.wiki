@@ -14,4 +14,15 @@ maxPages=300
 depth=3
 wait=90000
 ```
+## Example 2
 
+```
+url=http://www.msn.com/
+spanDomains=bing.com,foxsports.com,com
+excludeDomains=onmobile.msn.com
+outputDirectory=msn_firefox_bing_2
+scripts=openajax_a11y/scripts.txt
+browserVersion=firefox
+depth=3
+
+```
