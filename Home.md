@@ -26,11 +26,27 @@ Include urls that start with:
 
 ```
 url=http://msn.com/
-spanDomains=bing.com,foxsports.com
+spanDomains=msn.com,bing.com,foxsports.com
 excludeDomains=onmobile.msn.com
 outputDirectory=msn_firefox_bing_2
 scripts=openajax_a11y/scripts.txt
 browserVersion=firefox
 depth=3
+```
+## Example 3
 
+Starts at `http://www.shaverscreek.org/`
+
+Include urls that start with:
+* http(s)://shaverscreek.org
+* http(s)://*.shaverscreek.org
+
+
+```
+url=http://www.shaverscreek.org/
+spanDomains=shaverscreek.org
+outputDirectory=shaverscreek
+scripts=openajax_a11y/scripts.txt
+browserVersion=firefox
+depth=3
 ```
