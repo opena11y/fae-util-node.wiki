@@ -16,9 +16,17 @@ wait=90000
 ```
 ## Example 2
 
+Starts at `url=http://msn.com`
+
+Include urls that start with:
+* http(s)://msn.com
+* http(s)://*.msn.com (except onmobile.msn.com)
+* http(s)://bing.com
+* http(s)://foxsports.com
+
 ```
-url=http://www.msn.com/
-spanDomains=bing.com,foxsports.com,com
+url=http://msn.com/
+spanDomains=bing.com,foxsports.com
 excludeDomains=onmobile.msn.com
 outputDirectory=msn_firefox_bing_2
 scripts=openajax_a11y/scripts.txt
