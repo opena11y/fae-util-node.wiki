@@ -2,6 +2,17 @@
 
 ## Results files
 
+### status.txt 
+
+status=processing | complete
+url=[last URL processed]
+processed=117
+unprocessed=2
+excluded=237
+filtered=87
+time=508.031
+
+
 ### Excluded URLs
 
 Only the files that were excluded by configuration (e.g. pdf, docx, jpeg).
