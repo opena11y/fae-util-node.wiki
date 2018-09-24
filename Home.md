@@ -38,6 +38,7 @@ depth=3
 Starts at `http://www.shaverscreek.org/`
 
 Include urls that start with:
+* http(s)://www.shaverscreek.org
 * http(s)://shaverscreek.org
 * http(s)://*.shaverscreek.org
 
