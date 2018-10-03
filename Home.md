@@ -1,4 +1,4 @@
-# Notes for Impleemntation
+# Notes for Implementation
 
 ## Results files
 
